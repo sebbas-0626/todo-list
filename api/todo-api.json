@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "name": "Todo List API",
+  "requests": [
+    {
+      "name": "Listar tareas",
+      "url": "{{base_url}}/api/tasks",
+      "method": "GET"
+    },
+    {
+      "name": "Crear tarea",
+      "url": "{{base_url}}/api/tasks",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": {
+          "title": "Nueva tarea",
+          "description": "Descripción de la tarea"
+        }
+      }
+    },
+    {
+      "name": "Ver tarea",
+      "url": "{{base_url}}/api/tasks/{id}",
+      "method": "GET"
+    },
+    {
+      "name": "Actualizar tarea",
+      "url": "{{base_url}}/api/tasks/{id}",
+      "method": "PUT",
+      "body": {
+        "type": "json",
+        "raw": {
+          "title": "Tarea actualizada",
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "Eliminar tarea",
+      "url": "{{base_url}}/api/tasks/{id}",
+      "method": "DELETE"
+    }
+  ],
+  "variables": [
+    {
+      "name": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ]
+}
